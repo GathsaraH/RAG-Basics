@@ -1,0 +1,62 @@
+FREQUENTLY ASKED QUESTIONS (FAQ)
+
+General Questions
+
+Q: What is the company's refund policy?
+A: We offer a 30-day money-back guarantee on all products. If you are not satisfied, contact customer support within 30 days of purchase for a full refund.
+
+Q: How do I contact customer support?
+A: You can reach us via email at support@techinnovations.com, phone at 1-800-TECH-HELP, or through our live chat feature on the website (available Monday-Friday, 9 AM - 6 PM EST).
+
+Q: Do you offer technical support?
+A: Yes, technical support is available 24/7 for all premium subscribers. Basic plan users receive email support with a 48-hour response time.
+
+Product Questions
+
+Q: What are the system requirements?
+A: Our software works on Windows 10+, macOS 10.14+, and Linux Ubuntu 18.04+. Minimum 4GB RAM and 500MB free disk space required.
+
+Q: Can I use the product offline?
+A: Most features work offline. However, cloud synchronization and collaboration features require an internet connection.
+
+Q: How often is the software updated?
+A: We release major updates quarterly and minor patches monthly. All updates are automatic for subscribed users.
+
+Account and Billing
+
+Q: Can I cancel my subscription anytime?
+A: Yes, subscriptions can be cancelled at any time through your account settings. You will retain access until the end of your current billing period.
+
+Q: What payment methods do you accept?
+A: We accept all major credit cards (Visa, MasterCard, American Express), PayPal, and bank transfers for annual subscriptions.
+
+Q: Do you offer discounts for students or non-profits?
+A: Yes, we offer a 50% discount for verified students and non-profit organizations. Contact sales@techinnovations.com with proof of eligibility.
+
+Technical Issues
+
+Q: The software crashes on startup. What should I do?
+A: First, ensure your system meets the minimum requirements. Try reinstalling the software, clearing cache files, or running as administrator. If the issue persists, contact technical support with error logs.
+
+Q: My data seems to have disappeared. Can it be recovered?
+A: Check your cloud sync settings. Data stored locally may be recovered from backup files in the Documents folder. Cloud data is automatically backed up and can be restored through your account settings.
+
+Q: How do I export my data?
+A: Go to Settings > Data Management > Export. You can export in JSON, CSV, or Excel format. All data exports are encrypted for security.
+
+Shipping and Delivery
+
+Q: How long does shipping take?
+A: Digital products are delivered instantly via email. Physical products ship within 2-3 business days and typically arrive within 5-7 business days for standard shipping within the US.
+
+Q: Do you ship internationally?
+A: Yes, we ship to most countries. International shipping typically takes 10-14 business days and additional fees may apply.
+
+Privacy and Security
+
+Q: Is my data secure?
+A: Yes, we use industry-standard encryption (AES-256) and comply with GDPR and CCPA regulations. We never sell your personal data to third parties.
+
+Q: Can I delete my account and all associated data?
+A: Yes, you can request account deletion through Settings > Privacy > Delete Account. All data will be permanently removed within 30 days of your request.
+
